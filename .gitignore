@@ -1,0 +1,16 @@
+# Python
+venv/
+.env
+pycache/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Amvera
+*.log
+
+# Системные
+.DS_Store
+Thumbs.db
